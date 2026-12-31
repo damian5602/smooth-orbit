@@ -1,0 +1,60 @@
+name = "Orbit Island"
+description = "Hover to expand, scroll to switch cards and click the center to keep the island open. Includes media controls, today's agenda, system meters and cards from other add-ons."
+repository = "damian5602/smooth-orbit"
+version = "1.0.0"
+island = ["clock", "music", "weather", "calendar", "system", "network", "battery", "widgets"]
+accent = "#59c8ed"
+tags = ["island", "notch", "music", "calendar", "system", "widgets"]
+screenshots = ["clock.png", "music.png", "system.png"]
+
+[[options]]
+key = "open"
+label = "Expand on"
+choices = ["Hover", "Click"]
+
+[[options]]
+key = "shape"
+label = "Shape"
+choices = ["Floating", "Notch"]
+
+[[options]]
+key = "activity"
+label = "Compact view"
+choices = ["Automatic", "Manual"]
+
+[[options]]
+key = "hide_calendar"
+label = "Hide today's agenda"
+
+[[options]]
+key = "hide_stats"
+label = "Hide system and network"
+
+[[options]]
+key = "hide_widgets"
+label = "Hide other add-ons"
+
+[i18n.pl]
+name = "Wyspa Orbit"
+description = "Najedź, aby rozwinąć. Zmieniaj karty kółkiem i kliknij środek, aby przypiąć wyspę. Znajdziesz tu odtwarzacz, plan dnia, obciążenie komputera i karty innych dodatków."
+
+[i18n.pl.options.open]
+label = "Rozwijanie"
+choices = ["Najazd", "Kliknięcie"]
+
+[i18n.pl.options.shape]
+label = "Kształt"
+choices = ["Pływająca", "Notch"]
+
+[i18n.pl.options.activity]
+label = "Widok zwinięty"
+choices = ["Automatyczny", "Ręczny"]
+
+[i18n.pl.options.hide_calendar]
+label = "Ukryj plan dnia"
+
+[i18n.pl.options.hide_stats]
+label = "Ukryj obciążenie komputera i sieć"
+
+[i18n.pl.options.hide_widgets]
+label = "Ukryj pozostałe dodatki"
