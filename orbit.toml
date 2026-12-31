@@ -1,11 +1,17 @@
 name = "Orbit Island"
 description = "Hover to expand, scroll to switch cards and click the center to keep the island open. Includes media controls, today's agenda, system meters and cards from other add-ons."
 repository = "damian5602/smooth-orbit"
-version = "1.0.0"
+version = "1.1.0"
 island = ["clock", "music", "weather", "calendar", "system", "network", "battery", "widgets"]
 accent = "#59c8ed"
 tags = ["island", "notch", "music", "calendar", "system", "widgets"]
 screenshots = ["clock.png", "music.png", "system.png"]
+
+[style]
+name = "Lagoon"
+background = "#0d1b27"
+text = "#f1f8ff"
+border = "#2c5063"
 
 [[options]]
 key = "open"
